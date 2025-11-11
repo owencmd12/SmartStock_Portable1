@@ -1,0 +1,1 @@
+# SmartStock_Portable1
